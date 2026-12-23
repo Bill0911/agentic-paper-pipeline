@@ -1,0 +1,12 @@
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+
+# Papers, sources and run output stay local
+sources/*
+!sources/.gitkeep
+stages/*/output/*
+!stages/*/output/.gitkeep
+*.docx
+*.pdf
